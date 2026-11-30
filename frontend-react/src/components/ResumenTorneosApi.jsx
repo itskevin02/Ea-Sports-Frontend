@@ -174,6 +174,18 @@ function ResumenTorneosApi() {
       return
     }
 
+
+    if (descripcion.length > 255) {
+      setError('La descripción no puede superar los 255 caracteres.')
+      return
+    }
+
+
+    if (formulario.imagen.trim().length > 255) {
+      setError('La URL de imagen no puede superar los 255 caracteres.')
+      return
+    }
+
     if (formulario.modalidad === 'Presencial' && !lugar) {
       setError('Debes indicar el lugar del torneo presencial.')
       return
@@ -413,6 +425,7 @@ function ResumenTorneosApi() {
                   <option value="Online">
                     Online
                   </option>
+
                   <option value="Presencial">
                     Presencial
                   </option>
@@ -528,11 +541,16 @@ function ResumenTorneosApi() {
                   id="descripcionTorneo"
                   name="descripcion"
                   rows="3"
+                  maxLength={255}
                   className="form-control"
                   placeholder="Describe el torneo y sus reglas generales"
                   value={formulario.descripcion}
                   onChange={cambiarCampo}
                 />
+
+                <small className="text-white-50">
+                  {formulario.descripcion.length}/255 caracteres
+                </small>
               </div>
 
               {/* IMAGEN */}
@@ -545,6 +563,7 @@ function ResumenTorneosApi() {
                   id="imagenTorneo"
                   name="imagen"
                   type="url"
+                  maxLength={255}
                   className="form-control"
                   placeholder="https://ejemplo.com/torneo.jpg"
                   value={formulario.imagen}
