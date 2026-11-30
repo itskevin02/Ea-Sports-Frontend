@@ -1,3 +1,4 @@
+
 import { useState } from 'react'
 
 import ResumenTorneosApi from '../components/ResumenTorneosApi'
@@ -11,7 +12,7 @@ function Administracion() {
   const [mostrarEp2, setMostrarEp2] = useState(false)
 
   return (
-    <div>
+    <div className="panel-administracion" data-bs-theme="dark">
 
       <h2 className="mb-3">
         Panel de Administración

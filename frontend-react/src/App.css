@@ -1,91 +1,10 @@
+
 body {
   margin: 0;
 }
 
 
-.formulario-ep3 {
-  background-color: #f8f9fa !important;
-  border: 1px solid #cbd3dd !important;
-  border-radius: 12px !important;
-}
-
-
-.formulario-ep3 .form-label {
-  display: block;
-  color: #212529 !important;
-  font-weight: 600;
-  text-align: left;
-  margin-bottom: 8px;
-}
-
-
-.formulario-ep3 .form-control,
-.formulario-ep3 .form-select {
-  background-color: #ffffff !important;
-  color: #212529 !important;
-
-  border: 2px solid #aab4c3 !important;
-  border-radius: 8px !important;
-
-  min-height: 46px;
-  padding: 10px 14px;
-
-  box-shadow: none;
-}
-
-
-.formulario-ep3 .form-control::placeholder {
-  color: #6c757d;
-  opacity: 1;
-}
-
-
-.formulario-ep3 .form-control:focus,
-.formulario-ep3 .form-select:focus {
-  background-color: #ffffff !important;
-  color: #212529 !important;
-
-  border-color: #0d6efd !important;
-
-  box-shadow: 0 0 0 3px
-    rgba(13, 110, 253, 0.15) !important;
-
-  outline: none;
-}
-
-
-.formulario-ep3 .form-control:disabled,
-.formulario-ep3 .form-select:disabled {
-  background-color: #e9ecef !important;
-  color: #6c757d !important;
-  border-color: #ced4da !important;
-  opacity: 1;
-}
-
-
-.formulario-ep3 input[type="date"] {
-  color-scheme: light;
-}
-
-
-.formulario-ep3 small {
-  font-size: 0.85rem;
-  line-height: 1.4;
-}
-
-
-@media (max-width: 576px) {
-
-  .formulario-ep3 {
-    padding: 16px !important;
-  }
-
-  .formulario-ep3 .form-control,
-  .formulario-ep3 .form-select {
-    width: 100%;
-    min-height: 44px;
-  }
-}
+/* Header */
 
 .titulo-header {
   font-size: 1.25rem;
@@ -96,9 +15,270 @@ body {
   text-align: left;
 }
 
+
+/* Estilos generales de las vistas */
+
+.vistas-app {
+  background-color: #0d1529;
+  color: #ffffff;
+  flex-grow: 1;
+}
+
+.vistas-app h2 {
+  color: #ffffff;
+}
+
+
+/* Tarjetas y contenedores */
+
+.vistas-app .card {
+  background: linear-gradient(
+    120deg,
+    #101b37 0%,
+    #15264c 55%,
+    #0d1529 100%
+  ) !important;
+
+  color: #ffffff;
+  border: 1px solid #29416e !important;
+  border-radius: 12px;
+}
+
+.vistas-app .card .border.rounded,
+.vistas-app .card .border.rounded-3 {
+  background-color: #15264c !important;
+  border-color: #3d5477 !important;
+}
+
+
+/* Formularios */
+
+.vistas-app .formulario-ep3 {
+  background: #15264c !important;
+  border: 1px solid #3d5477 !important;
+  border-radius: 12px !important;
+}
+
+.vistas-app .form-label {
+  color: #ffffff !important;
+  font-weight: 600;
+}
+
+.vistas-app .formulario-ep3 .form-label {
+  display: block;
+  text-align: left;
+  margin-bottom: 8px;
+}
+
+.vistas-app .formulario-ep3 small {
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+
+/* Textos secundarios */
+
+.vistas-app .text-dark {
+  color: #ffffff !important;
+}
+
+.vistas-app .text-secondary,
+.vistas-app .text-muted,
+.vistas-app .text-white-50 {
+  color: #c3d0e5 !important;
+}
+
+.vistas-app .text-success {
+  color: #75d6a0 !important;
+}
+
+.vistas-app .text-danger {
+  color: #ff8b95 !important;
+}
+
+.vistas-app .text-warning {
+  color: #ffda6a !important;
+}
+
+
+/* Campos de texto y selectores */
+
+.vistas-app .form-control,
+.vistas-app .form-select {
+  background-color: #293d60 !important;
+  color: #ffffff !important;
+
+  border: 2px solid #62799c !important;
+
+  min-height: 46px;
+  padding: 10px 14px;
+
+  box-shadow: none;
+}
+
+.vistas-app .form-select {
+  padding-right: 36px;
+}
+
+.vistas-app .form-control::placeholder {
+  color: #c3d0e5;
+  opacity: 1;
+}
+
+
+/* Campos seleccionados */
+
+.vistas-app .form-control:focus,
+.vistas-app .form-select:focus {
+  background-color: #30486e !important;
+  color: #ffffff !important;
+
+  border-color: #74a9ff !important;
+
+  box-shadow: 0 0 0 3px
+    rgba(59, 130, 246, 0.25) !important;
+}
+
+
+/* Campos deshabilitados */
+
+.vistas-app .form-control:disabled,
+.vistas-app .form-select:disabled {
+  background-color: #1c2940 !important;
+  color: #94a3b8 !important;
+
+  border-color: #40506a !important;
+  opacity: 1;
+}
+
+
+/* Campos de fecha */
+
+.vistas-app input[type="date"],
+.vistas-app input[type="datetime-local"] {
+  color-scheme: dark;
+}
+
+
+/* Tablas */
+
+.vistas-app .table {
+  --bs-table-bg: #15264c;
+  --bs-table-color: #ffffff;
+  --bs-table-border-color: #3d5477;
+
+  --bs-table-striped-bg: #203456;
+  --bs-table-striped-color: #ffffff;
+
+  --bs-table-hover-bg: #293d60;
+  --bs-table-hover-color: #ffffff;
+}
+
+.vistas-app .table thead {
+  --bs-table-bg: #0d1529;
+}
+
+
+/* Botones secundarios */
+
+.vistas-app .btn-outline-primary {
+  --bs-btn-color: #74a9ff;
+  --bs-btn-border-color: #74a9ff;
+}
+
+.vistas-app .btn-outline-secondary {
+  --bs-btn-color: #c3d0e5;
+  --bs-btn-border-color: #62799c;
+  --bs-btn-hover-bg: #40506a;
+  --bs-btn-hover-border-color: #62799c;
+}
+
+.vistas-app .btn-outline-danger {
+  --bs-btn-color: #ff8b95;
+  --bs-btn-border-color: #ff8b95;
+}
+
+.vistas-app .btn-outline-success {
+  --bs-btn-color: #75d6a0;
+  --bs-btn-border-color: #75d6a0;
+}
+
+
+/* Tarjetas de la pagina de inicio */
+
+.vistas-app .inicio-estadistica,
+.vistas-app .inicio-torneo,
+.vistas-app .inicio-acceso {
+  background-color: #15264c;
+  color: #ffffff;
+
+  border: 1px solid #3d5477;
+}
+
+.vistas-app .inicio-estadistica h2 {
+  color: #74a9ff;
+}
+
+.vistas-app .inicio-estadistica p,
+.vistas-app .inicio-estadistica small,
+.vistas-app .inicio-torneo-juego,
+.vistas-app .inicio-torneo-info span,
+.vistas-app .inicio-acceso p {
+  color: #c3d0e5;
+}
+
+.vistas-app .inicio-torneo-info {
+  border-bottom-color: #3d5477;
+}
+
+.vistas-app .inicio-acceso-icono {
+  background-color: #293d60;
+  color: #74a9ff;
+}
+
+
+/* Organizacion y tamaño de formularios */
+
+.vistas-app form {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: left;
+}
+
+.vistas-app .form-label {
+  display: block;
+  text-align: left;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.vistas-app .form-control,
+.vistas-app .form-select {
+  min-height: 40px;
+  padding: 7px 12px;
+  font-size: 0.95rem;
+}
+
+.vistas-app .form-select {
+  padding-right: 36px;
+}
+
+.vistas-app form .row {
+  --bs-gutter-y: 0.85rem;
+}
+
+.vistas-app textarea.form-control {
+  min-height: 90px;
+}
+
+/* Adaptacion para celulares */
+
 @media (max-width: 576px) {
 
-  .titulo-header {
+  .vistas-app .form-control,
+  .vistas-app .form-select {
+    min-height: 44px;
     font-size: 1rem;
   }
 

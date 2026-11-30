@@ -25,7 +25,6 @@ function App() {
   const [vistaActual, setVistaActual] = useState('inicio')
   const [torneoSeleccionado, setTorneoSeleccionado] = useState(null)
 
-  // Vistas que requieren iniciar sesión
   const vistasProtegidas = [
     'inscripcion',
     'perfil',
@@ -33,20 +32,17 @@ function App() {
     'administracion'
   ]
 
-  // Permisos del panel Organizador
   const puedeOrganizar =
     usuario?.rol === 'ADMIN' ||
     usuario?.rol === 'ORGANIZADOR'
 
   function cambiarVista(vista) {
 
-    // Comprobar que exista una sesión
     if (!autenticado && vistasProtegidas.includes(vista)) {
       setVistaActual('login')
       return
     }
 
-    // Solo el administrador puede administrar
     if (
       vista === 'administracion' &&
       usuario?.rol !== 'ADMIN'
@@ -55,7 +51,6 @@ function App() {
       return
     }
 
-    // Solo ADMIN y ORGANIZADOR pueden organizar
     if (
       vista === 'organizador' &&
       !puedeOrganizar
@@ -64,7 +59,6 @@ function App() {
       return
     }
 
-    // Evitar abrir un torneo sin seleccionarlo
     if (vista === 'detalle' && !torneoSeleccionado) {
       setVistaActual('torneos')
       return
@@ -110,7 +104,10 @@ function App() {
         alSalir={alSalir}
       />
 
-      <main className="container-fluid px-3 px-lg-4 py-4">
+      <main
+  className="container-fluid px-3 px-lg-4 py-4 vistas-app"
+  data-bs-theme="dark"
+>
 
         {!autenticado && (
           vistaActual === 'login' ||
